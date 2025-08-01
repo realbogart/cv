@@ -6,8 +6,13 @@
   },
   "aboutMe": {
     "paragraphs": [
+<<<<<<< HEAD
       "Passionate programmer who enjoys improving the developer experience through tools and automation. Recently focused on agentic AI and LLM-driven automation, with a background in distributed build infrastructure, CI/CD systems and cloud platforms at scale.",
       "In my spare time I hang out with my family, code in Haskell and Nix, develop sound plugins, make music and go for runs.",
+=======
+      "Passionate programmer who enjoys making developers more efficient through tools and automation, whether it's optimizing build processes, enhancing CI/CD pipelines, or creating developer-friendly frameworks.",
+      "In my spare time I hang out with my family, code in Haskell and Nix, improve my agentic AI workflow, make music and go for runs.",
+>>>>>>> 4462d7d (Update cv)
       "Founder and CEO of <a href=\"https://www.sonic-stride.com/\" class=\"contact\" target=\"_blank\">Sonic Stride AB</a>."
     ]
   },
@@ -50,7 +55,11 @@
     },
     {
       "title": "skills",
+<<<<<<< HEAD
       "content": "<h2>Programming</h2>C/C++, CMake, C#, Python, Haskell, Nix, HTML/CSS<h2>AI</h2>AI Agents, LLM Orchestration, Agentic Workflows, Claude Code, Microsoft Foundry<h2>Cloud</h2>Azure, Kubernetes, Docker, Proxmox, Terraform, Infrastructure as Code<h2>Development Tools</h2>Git, GitLab, GitHub, Conan, Artifactory, Ansible, Visual Studio, SVN<h2>General</h2>Cross-Platform Development (Windows, Linux, macOS), Technical Leadership, CI/CD, Automation, Dependency Management"
+=======
+      "content": "<h2>Programming</h2>C/C++, CMake, C#, Python, Haskell, Nix, HTML/CSS<h2>Development Tools</h2>Git, GitLab, Conan, Artifactory, Kubernetes, Azure DevOps, Docker, Terraform, Ansible, Visual Studio, Jira<h2>General</h2>Cross-Platform Development (Windows, Linux, macOS), Technical Leadership, CI/CD, Automation, Dependency Management, Infrastructure as Code"
+>>>>>>> 4462d7d (Update cv)
     },
     {
       "title": "hobbies",
