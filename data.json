@@ -2,11 +2,11 @@
   "outputFilename": "cv.pdf",
   "header": {
     "name": "Johan Yngman",
-    "title": "Senior Software Engineer"
+    "title": "Senior Software Engineer | Build Engineering & DevOps"
   },
   "aboutMe": {
     "paragraphs": [
-      "Passionate programmer who enjoys improving the developer experience through tools and automation, whether it's optimizing build processes, enhancing CI/CD pipelines,, or creating easy-to-use APIs.",
+      "Passionate programmer who enjoys improving the developer experience through tools and automation. Recently focused on agentic AI and LLM-driven automation, with a background in distributed build infrastructure, CI/CD systems and cloud platforms at scale.",
       "In my spare time I hang out with my family, code in Haskell and Nix, develop sound plugins, make music and go for runs.",
       "Founder and CEO of <a href=\"https://www.sonic-stride.com/\" class=\"contact\" target=\"_blank\">Sonic Stride AB</a>."
     ]
@@ -50,7 +50,7 @@
     },
     {
       "title": "skills",
-      "content": "<h2>Programming</h2>C/C++, CMake, C#, Python, Haskell, Nix, HTML/CSS<h2>Development Tools</h2>Git, GitLab, GitHub, Conan, Artifactory, Kubernetes, Docker, Terraform, Claude Code, Ansible, Visual Studio, SVN<h2>General</h2>Cross-Platform Development (Windows, Linux, macOS), Technical Leadership, CI/CD, Automation, Dependency Management, Infrastructure as Code"
+      "content": "<h2>Programming</h2>C/C++, CMake, C#, Python, Haskell, Nix, HTML/CSS<h2>AI</h2>AI Agents, LLM Orchestration, Agentic Workflows, Claude Code, Microsoft Foundry<h2>Cloud</h2>Azure, Kubernetes, Docker, Proxmox, Terraform, Infrastructure as Code<h2>Development Tools</h2>Git, GitLab, GitHub, Conan, Artifactory, Ansible, Visual Studio, SVN<h2>General</h2>Cross-Platform Development (Windows, Linux, macOS), Technical Leadership, CI/CD, Automation, Dependency Management"
     },
     {
       "title": "hobbies",
@@ -75,8 +75,12 @@
               "description": "Optimizing build processes to improve efficiency, stability and reduce build times"
             },
             {
-              "title": "Pipeline Maintenance",
-              "description": "Working with Azure DevOps to enhance CI/CD pipelines and deployment workflows"
+              "title": "Cloud & Pipelines",
+              "description": "Enhancing CI/CD pipelines and deployment workflows on Azure DevOps at scale"
+            },
+            {
+              "title": "Agentic AI",
+              "description": "Designed and shipped autonomous AI agents for automated PR reviews and pipeline failure debugging, built on LLM orchestration"
             },
             {
               "title": "Localization",

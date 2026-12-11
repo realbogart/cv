@@ -202,8 +202,8 @@ html {
 
 .experience {
   float: left;
-  margin-top: 6px;
-  margin-bottom: 4px;
+  margin-top: 4px;
+  margin-bottom: 2px;
   width: 100%;
 }
 
@@ -214,7 +214,7 @@ html {
 
 .experience-list ul {
   margin-top: 0px;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .experience-list li {
@@ -251,7 +251,7 @@ html {
   /* color: #74521a; */
   color: #53678d;
   /* margin-top: 16px; */
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 }
 
 .main h2 {
@@ -275,5 +275,5 @@ html {
 }
 
 .section {
-  margin-bottom: 16px;
+  margin-bottom: 10px;
 }
