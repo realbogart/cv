@@ -50,7 +50,7 @@
     },
     {
       "title": "skills",
-      "content": "<h2>Programming</h2>C/C++, CMake, C#, Python, Haskell, Nix, HTML/CSS<h2>AI</h2>AI Agents, LLM Orchestration, Agentic Workflows, Claude Code, Microsoft Foundry<h2>Cloud</h2>Azure, Kubernetes, Docker, Proxmox, Terraform, Infrastructure as Code<h2>Development Tools</h2>Git, GitLab, GitHub, Azure DevOps, Conan, Artifactory, Ansible, Visual Studio, SVN<h2>General</h2>Cross-Platform Development (Windows, Linux, macOS), Technical Leadership, CI/CD, Automation, Dependency Management"
+      "content": "<h2>Programming</h2>C/C++ (MSVC, Clang), CMake, C#, Python, Haskell, Nix, HTML/CSS<h2>AI</h2>AI Agents, LLM Orchestration, Agentic Workflows, Claude Code, Microsoft Foundry<h2>Cloud</h2>Azure, Kubernetes, Docker, Proxmox, Terraform, Infrastructure as Code<h2>Development Tools</h2>Git, GitLab, GitHub, Azure DevOps, Conan, Artifactory, Ansible, Visual Studio, SVN<h2>General</h2>Cross-Platform Development (Windows, Linux, macOS), Technical Leadership, CI/CD, Automation, Dependency Management"
     },
     {
       "title": "hobbies",
